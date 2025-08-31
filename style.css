@@ -1,0 +1,452 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f9f9fc;
+  color: #222;
+  line-height: 1.6;
+  padding: 0 20px;
+}
+
+h2 {
+  color: #0f172a;
+  margin-bottom: 20px;
+  font-size: 1.8em;
+  border-bottom: 2px solid #38bdf8;
+  padding-bottom: 5px;
+}
+
+ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+/* Cabeçalho */
+header {
+  background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 2.8em;
+  margin-bottom: 10px;
+}
+
+header em {
+  font-weight: 300;
+  font-size: 1.2em;
+}
+
+/* Navegação */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  background: #111827;
+  padding: 15px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+  background: #374151;
+}
+
+/* Seções */
+section {
+  margin: 40px 0;
+}
+
+h2 {
+  color: #0f172a;
+  margin-bottom: 20px;
+  font-size: 1.8em;
+  border-bottom: 2px solid #38bdf8;
+  padding-bottom: 5px;
+}
+
+/* Seção: Sobre o Evento */
+#sobre {
+  background: #e0f2fe;
+  padding: 40px 20px;
+  border-radius: 10px;
+}
+
+#sobre img {
+  float: right;
+  margin-left: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#sobre p {
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+/* Seção: Programação */
+#programacao {
+  background: #f8fafc;
+  padding: 30px 20px;
+  border-left: 5px solid #3b82f6;
+  border-radius: 8px;
+}
+
+#programacao ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+#programacao li {
+  background: #e2e8f0;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+#programacao li:hover {
+  background: #cbd5e1;
+}
+
+/* Seção: Atividades Extras */
+#atividades {
+  background: #e0f2fe;
+  padding: 30px 20px;
+  border: 1px solid #e0f2fe;
+  border-radius: 10px;
+}
+
+#atividades article {
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #e0f2fe;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+#atividades h3 {
+  color: #3b82f6;
+}
+
+/* Seção: Palestrantes */
+#palestrantes {
+  padding: 30px 20px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+#palestrantes table {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+#palestrantes img {
+  width: 100px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Seção: Benefícios */
+#beneficios {
+  background: linear-gradient(to right, #f0f9ff, #e0f2fe);
+  padding: 30px 20px;
+  border-radius: 10px;
+}
+
+#beneficios ul li {
+  list-style: none;
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+#beneficios ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #0ea5e9;
+}
+
+/* Seção: Inscrições */
+#inscricoes {
+  background: #fefce8;
+  padding: 30px 20px;
+  border-radius: 10px;
+  border: 1px solid #fde68a;
+}
+
+#inscricoes form label {
+  font-weight: 500;
+  color: #92400e;
+}
+
+#inscricoes form input[type="text"],
+#inscricoes form input[type="email"],
+#inscricoes form input[type="tel"],
+#inscricoes form select,
+#inscricoes form textarea {
+  margin-bottom: 15px;
+  background: #fff;
+}
+
+/* Seção: FAQ */
+#faq {
+  background: #f9fafb;
+  padding: 30px 20px;
+  border-radius: 10px;
+}
+
+#faq article {
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f3f4f6;
+  border-left: 4px solid #3b82f6;
+  border-radius: 5px;
+}
+
+#faq h3 {
+  margin-bottom: 5px;
+}
+
+/* Seção: Contato */
+#contato {
+  background: #f0f9ff;
+  padding: 30px 20px;
+  border-radius: 10px;
+}
+
+#contato a {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+#contato aside {
+  margin-top: 20px;
+  background: #e0f2fe;
+  padding: 15px;
+  border-left: 5px solid #38bdf8;
+  border-radius: 5px;
+}
+
+#contato strong {
+  color: #0ea5e9;
+}
+
+/* Galeria */
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.galeria img {
+  max-width: 100%;
+  width: calc(50% - 20px);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+@media (min-width: 768px) {
+  .galeria img {
+    width: calc(25% - 20px);
+  }
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+/* Depoimentos */
+#depoimentos blockquote {
+  border-left: 4px solid #0ea5e9;
+  padding-left: 15px;
+  margin-bottom: 20px;
+  font-style: italic;
+  background: #f0f9ff;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+/* Patrocinadores */
+.patrocinadores {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.patrocinadores figure {
+  text-align: center;
+}
+
+.patrocinadores img {
+  max-width: 120px;
+  filter: grayscale(100%);
+  transition: filter 0.3s;
+}
+
+.patrocinadores img:hover {
+  filter: grayscale(0%);
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background: #f1f5f9;
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+/* Tabela */
+#palestrantes table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#palestrantes {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+/* Lista */
+ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+/* Formulário */
+form {
+  background: #f1f5f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+  margin: 10px 0 20px 0;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+  accent-color: #3b82f6;
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+}
+
+input[type="submit"],
+.botao-estilizado {
+  background: #3b82f6;
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  padding: 12px 24px;
+  margin-top: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+  display: inline-block;
+  transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover,
+.botao-estilizado:hover {
+  background: #2563eb;
+}
+
+/* Rodapé */
+footer {
+  background: #1f2937;
+  color: #d1d5db;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-top: 3px solid #3b82f6;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .patrocinadores {
+    flex-direction: column;
+    align-items: center;
+  }
+}
